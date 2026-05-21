@@ -1,0 +1,40 @@
+# ⚡CRUD operations 
+
+A RESTful CRUD API for an Electric Bike website built with Node.js, Express, and MongoDB.
+
+## 🚀 How to Run Locally
+
+### Prerequisites
+- Node.js installed
+- MongoDB installed and running
+
+### Steps
+
+1. Clone the repository
+   git clone https://github.com/https://github.com/http-aliha7/web-assignment4.git
+   cd electric-bike-api
+
+2. Install dependencies
+   npm install
+
+3. Create a .env file in the root folder
+   MONGO_URI=mongodb://127.0.0.1:27017/electricbikedb
+   PORT=5000
+
+4. Start MongoDB (in a separate terminal)
+   mongod
+
+5. Run the server
+   npm run dev
+
+6. API runs at: http://localhost:5000
+
+## 📡 API Routes
+
+| Method | Route        | Description       |
+|--------|--------------|-------------------|
+| GET    | /items       | Get all bikes     |
+| GET    | /items/:id   | Get one bike      |
+| POST   | /items       | Create a bike     |
+| PUT    | /items/:id   | Update a bike     |
+| DELETE | /items/:id   | Delete a bike     |
